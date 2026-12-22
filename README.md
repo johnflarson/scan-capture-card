@@ -254,4 +254,4 @@ on demand.
 - [CONTRIBUTING.md](CONTRIBUTING.md): how work is tracked, built, tested, reviewed
   and released (GitHub Issues + Project board, branches and PRs, CI, tagged releases).
 - [CHANGELOG.md](CHANGELOG.md): what changed in each version.
-- [CLAUDE.md](CLAUDE.md): architecture, design decisions and lessons learned.
+- [AGENTS.md](AGENTS.md): architecture, design decisions and lessons learned.

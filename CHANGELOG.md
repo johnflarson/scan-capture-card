@@ -10,6 +10,8 @@ section to the new version (see CONTRIBUTING.md, "Releasing").
 
 ## [Unreleased]
 
+- Agent rules moved from `CLAUDE.md` to `AGENTS.md`, which Pi and other agents read; `CLAUDE.md` now imports it.
+
 ## [0.3.0] - 2026-10-22
 
 The last release of the personal 0.x line: web UI, classical table detection, decks and
